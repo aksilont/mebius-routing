@@ -12,7 +12,7 @@
   "DomesticDNSIP": "77.88.8.8",
   "GeoipUrl": "https://raw.githubusercontent.com/runetfreedom/russia-v2ray-rules-dat/release/geoip.dat",
   "GeositeUrl": "https://raw.githubusercontent.com/runetfreedom/russia-v2ray-rules-dat/release/geosite.dat",
-  "LastUpdated": "1796275803",
+  "LastUpdated": "1796276401",
   "DnsHosts": {
     "lkfl2.nalog.ru": "213.24.64.175",
     "lknpd.nalog.ru": "213.24.64.181"
@@ -67,6 +67,8 @@
     "geoip:ru-blocked-community"
   ],
   "BlockSites": [
+    "geosite:win-spy",
+    "geosite:category-ads"    
   ],
   "BlockIp": [],
   "DomainStrategy": "IPIfNonMatch",
