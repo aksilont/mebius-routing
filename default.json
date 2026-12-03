@@ -12,28 +12,31 @@
   "DomesticDNSIP": "77.88.8.8",
   "GeoipUrl": "https://raw.githubusercontent.com/runetfreedom/russia-v2ray-rules-dat/release/geoip.dat",
   "GeositeUrl": "https://raw.githubusercontent.com/runetfreedom/russia-v2ray-rules-dat/release/geosite.dat",
-  "LastUpdated": "1796210020",
+  "LastUpdated": "1796275803",
   "DnsHosts": {
     "lkfl2.nalog.ru": "213.24.64.175",
     "lknpd.nalog.ru": "213.24.64.181"
   },
-  "RouteOrder": "block-direct-proxy",
+  "RouteOrder": "block-proxy-direct",
   "DirectSites": [
-    "geosite:yandex",
+    "geosite:private",
+    "geosite:category-ru",
+    "geosite:microsoft",
+    "geosite:apple",
+    "geosite:epicgames",
+    "geosite:riot",
+    "geosite:escapefromtarkov",
+    "geosite:steam",
+    "geosite:twitch",
+    "geosite:pinterest",
+    "geosite:faceit",
     "geosite:mihoyo",
     "domain:aksilont.ru",
     "domain:mosobleirc.ru"
   ],
   "DirectIp": [
-    "10.0.0.0/8",
-    "100.64.0.0/10",
-    "172.16.0.0/12",
-    "192.168.0.0/16",
-    "169.254.0.0/16",
-    "224.0.0.0/4",
-    "255.255.255.255",
-    "geoip:yandex",    
-    "geoip:RU-WHITELIST"
+    "geoip:private",
+    "geoip:ru-whitelist"
   ],
   "ProxySites": [
     "geosite:anthropic",
@@ -45,7 +48,6 @@
     "geosite:openai",
     "geosite:facebook",
     "geosite:facebook-dev",
-    "geosite:category-speedtest",
     "geosite:ookla-speedtest",
     "geosite:twitter",
     "geosite:x",
@@ -61,8 +63,8 @@
     "regexp:.*sal-emea.*\\.com$"
   ],
   "ProxyIp": [
-    "geoip:RU-BLOCKED",
-    "geoip:RU-BLOCKED-COMMUNITY"
+    "geoip:ru-blocked",
+    "geoip:ru-blocked-community"
   ],
   "BlockSites": [
   ],
