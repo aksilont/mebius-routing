@@ -12,7 +12,7 @@
   "DomesticDNSIP": "77.88.8.8",
   "GeoipUrl": "https://raw.githubusercontent.com/runetfreedom/russia-v2ray-rules-dat/release/geoip.dat",
   "GeositeUrl": "https://raw.githubusercontent.com/runetfreedom/russia-v2ray-rules-dat/release/geosite.dat",
-  "LastUpdated": "1796276401",
+  "LastUpdated": "1796280630",
   "DnsHosts": {
     "lkfl2.nalog.ru": "213.24.64.175",
     "lknpd.nalog.ru": "213.24.64.181"
@@ -56,6 +56,7 @@
     "geosite:medium",
     "geosite:youtube",
     "geosite:tiktok",
+    "domain:deepl.com",
     "domain:rutracker.org",
     "domain:myip.com",
     "domain:myip.ru",
