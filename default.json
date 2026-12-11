@@ -12,7 +12,7 @@
   "DomesticDNSIP": "8.8.8.8",
   "GeoipUrl": "https://raw.githubusercontent.com/runetfreedom/russia-v2ray-rules-dat/release/geoip.dat",
   "GeositeUrl": "https://raw.githubusercontent.com/runetfreedom/russia-v2ray-rules-dat/release/geosite.dat",
-  "LastUpdated": "1796814917",
+  "LastUpdated": "1796978018",
   "DnsHosts": {
     "lkfl2.nalog.ru": "213.24.64.175",
     "lknpd.nalog.ru": "213.24.64.181",
@@ -33,6 +33,8 @@
     "geosite:pinterest",
     "geosite:faceit",
     "geosite:mihoyo",
+    "geosite:hoyoverse",
+    "geosite:yandex",
     "domain:aksilont.ru",
     "domain:mosobleirc.ru",
     "domain:2gis.com",
@@ -108,7 +110,8 @@
   ],
   "DirectIp": [
     "geoip:private",
-    "geoip:ru-whitelist"
+    "geoip:ru-whitelist",
+    "geoip:yandex"
   ],
   "ProxySites": [
     "geosite:anthropic",
