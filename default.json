@@ -12,7 +12,7 @@
   "DomesticDNSIP": "8.8.8.8",
   "GeoipUrl": "https://raw.githubusercontent.com/runetfreedom/russia-v2ray-rules-dat/release/geoip.dat",
   "GeositeUrl": "https://raw.githubusercontent.com/runetfreedom/russia-v2ray-rules-dat/release/geosite.dat",
-  "LastUpdated": "1797246869",
+  "LastUpdated": "1798007184",
   "DnsHosts": {
     "lkfl2.nalog.ru": "213.24.64.175",
     "lknpd.nalog.ru": "213.24.64.181",
@@ -27,6 +27,7 @@
     "geosite:apple",
     "geosite:epicgames",
     "geosite:riot",
+    "geosite:reddit",
     "geosite:escapefromtarkov",
     "geosite:steam",
     "geosite:twitch",
